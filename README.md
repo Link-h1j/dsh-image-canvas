@@ -4,7 +4,7 @@
 > 用本机 ComfyUI 直接改图/出图，一键把批注变成给 Agent 的提示词。除 ComfyUI 推理外全部本地完成，
 > **不需要任何云端 API Key**。
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-DSH%20Desktop%20(Windows)-0f1115)
 ![Node](https://img.shields.io/badge/node-%3E%3D20-339933)
 
@@ -273,4 +273,8 @@ npm run verify                      # = check + verify:vendor + selftest:helpers
 
 ## License
 
-[MIT](LICENSE) © 2026 Link-h1j
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 Link-h1j
+
+本仓库基于 MIT 风格条款，但排除 Anthropic, PBC 及其关联方、代表其行事的员工/承包商，以及代表其利益的 Claude、Claude Code、ClaudeBot 等产品与自动化系统；这不是 OSI 认可的开源许可证。以 [LICENSE](LICENSE) 英文全文为准。
+
+`vendor/` 目录内的 three.js 及其示例模块属于第三方代码，保留其各自原有的 MIT 许可证（见 [vendor/README.md](vendor/README.md)），不属于本仓库 MITNC-1.0 授权范围。
